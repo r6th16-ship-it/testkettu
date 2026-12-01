@@ -1,0 +1,7 @@
+{
+  "name": "Fake Messages (Kettu)",
+  "description": "Add local-only fake messages and hide messages on this device.",
+  "authors": [{ "name": "OpenAI", "id": "0" }],
+  "main": "index.js",
+  "vendetta": { "icon": "ic_message" }
+}
